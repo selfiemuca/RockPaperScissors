@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовые цвета -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Фоновые цвета -->
+    <color name="background_dark">#2B4B6F</color>
+    <color name="background_panel">#3F6B9C</color>
+
+    <!-- Цвета бойцов -->
+    <color name="brawler_red">#F05454</color>
+    <color name="brawler_green">#6A9739</color>
+    <color name="brawler_blue">#4A9B9B</color>
+    <color name="brawler_purple">#A76FCF</color>
+    <color name="brawler_yellow">#F9D371</color>
+
+    <!-- Цвета текста -->
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_dark">#000000</color>
+    <color name="text_gray">#CCCCCC</color>
+
+    <!-- Цвет для иконок -->
+    <color name="ic_launcher_background">#2B4B6F</color>
+</resources>

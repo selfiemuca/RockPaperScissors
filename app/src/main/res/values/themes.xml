@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RockPaperScissors" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#2B4B6F</item>
+        <item name="colorPrimaryVariant">#1A2F4A</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">#F9D371</item>
+        <item name="colorSecondaryVariant">#D4A53C</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- Background color -->
+        <item name="android:windowBackground">#2B4B6F</item>
+    </style>
+</resources>
